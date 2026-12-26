@@ -1,0 +1,29 @@
+=========================================
+  System Health Report - Sat Dec 26 11:37:27 UTC 2026
+  Host: LAPTOP-EBHQSOJ5
+  OS: Linux 6.18.58.1-microsoft-standard-WSL2
+  Threshold: 50%
+=========================================
+
+--- Uptime & Load Average ---
+ 11:37:27 up 15 min,  1 user,  load average: 0.07, 0.04, 0.00
+
+--- Memory Usage (RAM) ---
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       532Mi       6.9Gi       4.1Mi       272Mi       7.1Gi
+Swap:          2.0Gi          0B       2.0Gi
+OK: RAM usage is healthy at 7%.
+
+--- Disk Usage ---
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G  1.6G  955G   1% /
+OK: Disk usage is healthy at 1%.
+
+--- Top 5 Memory-Consuming Processes ---
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         337  0.0  0.4 123484 32624 ?        Ssl  11:22   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+root         162  0.0  0.3  44120 29852 ?        Ss   11:22   0:00 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
+root          47  0.0  0.3  58864 24344 ?        S<s  11:22   0:00 /usr/lib/systemd/systemd-journald
+root           1  0.0  0.1  24140 15440 ?        Ss   11:22   0:00 /sbin/init
+systemd+      82  0.0  0.1  22292 14512 ?        Ss   11:22   0:00 /usr/lib/systemd/systemd-resolved
+
