@@ -1,0 +1,64 @@
+[ROTATED] Old log archived to health_report_20261227_223906.log.gz
+=========================================
+  System Health Report - Sun Dec 27 22:39:06 UTC 2026
+  Host: LAPTOP-EBHQSOJ5 | OS: Linux 6.18.58.1-microsoft-standard-WSL2
+  Threshold: 50%
+=========================================
+ 22:39:06 up 1 min,  1 user,  load average: 0.00, 0.00, 0.00
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       521Mi       6.6Gi       4.1Mi       623Mi       7.1Gi
+Swap:          2.0Gi          0B       2.0Gi
+OK: RAM at 7%.
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G  1.7G  955G   1% /
+OK: Disk at 1%.
+--- Top 5 Memory Processes ---
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         325  0.2  0.4 123484 32680 ?        Ssl  22:38   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+root         146  0.4  0.3  44120 29848 ?        Ss   22:38   0:00 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
+root          47  0.2  0.3  50676 24052 ?        S<s  22:38   0:00 /usr/lib/systemd/systemd-journald
+root           1  0.8  0.1  24500 15456 ?        Ss   22:37   0:00 /sbin/init
+root         168  0.1  0.1 1792044 15348 ?       Ssl  22:38   0:00 /usr/libexec/wsl-pro-service
+
+=========================================
+  System Health Report - Sun Dec 27 22:39:06 UTC 2026
+  Host: LAPTOP-EBHQSOJ5 | OS: Linux 6.18.58.1-microsoft-standard-WSL2
+  Threshold: 50%
+=========================================
+ 22:39:06 up 1 min,  1 user,  load average: 0.00, 0.00, 0.00
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       524Mi       6.6Gi       4.1Mi       623Mi       7.1Gi
+Swap:          2.0Gi          0B       2.0Gi
+OK: RAM at 7%.
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G  1.7G  955G   1% /
+OK: Disk at 1%.
+--- Top 5 Memory Processes ---
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         325  0.2  0.4 123484 32680 ?        Ssl  22:38   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+root         146  0.4  0.3  44120 29848 ?        Ss   22:38   0:00 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
+root          47  0.2  0.3  50676 24052 ?        S<s  22:38   0:00 /usr/lib/systemd/systemd-journald
+root           1  0.8  0.1  24500 15456 ?        Ss   22:37   0:00 /sbin/init
+root         168  0.1  0.1 1792044 15348 ?       Ssl  22:38   0:00 /usr/libexec/wsl-pro-service
+
+=========================================
+  System Health Report - Sun Dec 27 22:45:01 UTC 2026
+  Host: LAPTOP-EBHQSOJ5 | OS: Linux 6.18.58.1-microsoft-standard-WSL2
+  Threshold: 80%
+=========================================
+ 22:45:01 up 7 min,  1 user,  load average: 0.12, 0.07, 0.02
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       534Mi       6.9Gi       4.1Mi       270Mi       7.1Gi
+Swap:          2.0Gi          0B       2.0Gi
+OK: RAM at 7%.
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G  1.7G  955G   1% /
+OK: Disk at 1%.
+--- Top 5 Memory Processes ---
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         325  0.0  0.4 123484 32680 ?        Ssl  22:38   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+root         146  0.0  0.3  44120 29848 ?        Ss   22:38   0:00 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
+root          47  0.0  0.3  58872 24472 ?        S<s  22:38   0:00 /usr/lib/systemd/systemd-journald
+root           1  0.1  0.1  24500 15528 ?        Ss   22:37   0:00 /sbin/init
+root         168  0.0  0.1 1792044 15376 ?       Ssl  22:38   0:00 /usr/libexec/wsl-pro-service
+
